@@ -1,0 +1,7 @@
+streamlit
+openai
+requests
+sqlparse
+pandas
+python-dotenv
+Pygments
